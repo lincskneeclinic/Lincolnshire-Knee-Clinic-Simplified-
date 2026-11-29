@@ -1638,3 +1638,28 @@ export const blogArticles: Record<string, ArticleContent> = {
     ]
   }
 };
+
+/**
+ * Articles whose body is the generic template (identical takeaways, sections and
+ * FAQs regardless of topic). Hidden from the Education Hub, sitemap, newsletter
+ * digest and direct URLs (404) until a topic-specific article replaces them.
+ * To republish a slug: write the real article, then delete it from this list.
+ * Hidden 2026-11-29 by agreement with Mr Pacheco.
+ */
+export const HIDDEN_TEMPLATED_ARTICLE_SLUGS: string[] = [
+  "how-long-does-knee-replacement-last",
+  "total-vs-partial-knee-replacement",
+  "revision-knee-replacement-guide",
+  "acl-tears-surgery-vs-conservative",
+  "meniscus-tears-repair-vs-meniscectomy",
+  "steroid-vs-hyaluronic-acid",
+  "prp-therapy-guidelines",
+  "arthrosamid-hydrogel-guide",
+  "returning-to-driving-safely",
+  "returning-to-work-checklist",
+  "milestone-targets-replacement",
+  "preparing-home-for-surgery",
+  "what-to-expect-surgery-day",
+  "how-knee-pain-diagnosed",
+  "when-to-see-specialist",
+];

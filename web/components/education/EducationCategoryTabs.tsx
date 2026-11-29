@@ -126,9 +126,19 @@ export function EducationCategoryTabs({ blogs, articles }: EducationCategoryTabs
 
       {items.length === 0 ? (
         <p className="text-sm text-text-secondary font-medium py-8 text-center">
-          {activeTab === "blog"
-            ? "No patient blogs published in this category yet."
-            : "No in-depth articles published in this category yet."}
+          {blogs.length === 0 && articles.length === 0 ? (
+            <>
+              New patient guides for this topic are being prepared. In the meantime, see our{" "}
+              <a href="/conditions" className="text-clinical-teal underline font-semibold">conditions</a>{" "}
+              and{" "}
+              <a href="/treatments" className="text-clinical-teal underline font-semibold">treatments</a>{" "}
+              pages.
+            </>
+          ) : activeTab === "blog" ? (
+            "No patient blogs published in this category yet."
+          ) : (
+            "No in-depth articles published in this category yet."
+          )}
         </p>
       ) : (
         <ArticleGrid items={activeItems} />

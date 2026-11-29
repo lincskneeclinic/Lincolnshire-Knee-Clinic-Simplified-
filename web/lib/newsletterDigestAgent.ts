@@ -1,5 +1,5 @@
 import { GoogleGenerativeAI } from "@google/generative-ai";
-import { blogArticles } from "@/data/articles";
+import { blogArticles, HIDDEN_TEMPLATED_ARTICLE_SLUGS } from "@/data/articles";
 import { getStoreValue } from "./dataStore";
 import { convertNewsletterMarkdownToHtml } from "./newsletterMarkdown";
 import { getTrendingCommunityTopics } from "./communityDigest";
@@ -17,7 +17,9 @@ const MONTHLY_THEMES = [
 ];
 
 function getRecentArticles() {
-  const sorted = Object.values(blogArticles).sort(
+  const sorted = Object.values(blogArticles)
+    .filter((a) => !HIDDEN_TEMPLATED_ARTICLE_SLUGS.includes(a.slug))
+    .sort(
     (a, b) => new Date(b.datePublished).getTime() - new Date(a.datePublished).getTime()
   );
   const cutoff = Date.now() - RECENT_DAYS * 24 * 60 * 60 * 1000;
