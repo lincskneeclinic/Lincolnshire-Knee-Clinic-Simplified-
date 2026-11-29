@@ -14,9 +14,11 @@ function Stars({ rating }: { rating: number }) {
 export function GoogleReviewsBlock({
   data,
   limit = 5,
+  fullText = false,
 }: {
   data: GoogleReviewsData;
   limit?: number;
+  fullText?: boolean;
 }) {
   const shown = data.reviews.slice(0, limit);
   return (
@@ -37,7 +39,7 @@ export function GoogleReviewsBlock({
                 <Stars rating={r.rating} />
                 <span className="text-text-muted">{r.relativeTime}</span>
               </div>
-              <blockquote className="text-sm text-text-secondary leading-relaxed line-clamp-6">
+              <blockquote className={`text-sm text-text-secondary leading-relaxed ${fullText ? "" : "line-clamp-6"}`}>
                 {r.text}
               </blockquote>
               <figcaption className="mt-2 text-xs font-semibold text-text-primary">{r.author}</figcaption>
