@@ -207,13 +207,13 @@ export default async function CategoryPage({ params }: PageProps) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Breadcrumbs
         items={[
-          { label: "Education & Blog", href: "/education" },
+          { label: "Education", href: "/education" },
           { label: data.categoryLabel }
         ]}
       />
 
       <PageHeader
-        category="Education & Blog Category"
+        category="Education Category"
         title={data.title}
         subtitle={data.description}
       />

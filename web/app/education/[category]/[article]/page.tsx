@@ -221,7 +221,7 @@ export default async function ArticlePage({ params }: PageProps) {
       {/* Breadcrumbs */}
       <Breadcrumbs
         items={[
-          { label: "Education & Blog", href: "/education" },
+          { label: "Education", href: "/education" },
           { label: data.categoryLabel, href: `/education/${data.category}` },
           { label: displayTitle }
         ]}
