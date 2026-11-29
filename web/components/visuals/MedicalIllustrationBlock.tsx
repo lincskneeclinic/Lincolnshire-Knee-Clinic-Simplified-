@@ -175,11 +175,7 @@ export const MedicalIllustrationBlock: React.FC<MedicalIllustrationBlockProps> =
 
       {/* Render the caption */}
       <VisualCaption>
-        {asset.caption}. {asset.annotations && asset.annotations.length > 0 && (
-          <span className="block md:inline font-sans font-bold text-clinical-teal not-italic text-[10px] tracking-wider uppercase ml-1">
-            (Pulsing letters show planned interactive annotation markers)
-          </span>
-        )}
+        {asset.caption}
       </VisualCaption>
 
       {/* Annotation Legend Cards */}
