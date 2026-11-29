@@ -1,0 +1,91 @@
+{
+  "summary": "UK and international registry evidence shows modern total knee replacements last a very long time. Pooled registry data (Evans, Lancet 2019) found about 82% of total and about 70% of partial (unicompartmental) replacements survive 25 years. The NJR 23rd Annual Report (2026) reports around 5% revision at 20 years for the most commonly used total knee design, with some implants under 2% at 10 years. Revision risk is higher in younger patients (more years of use), for partial replacements, and after a first revision. Survival data do not capture patient satisfaction: about 20% report dissatisfaction in one review while others report 80-100% satisfied. Evidence is strongest for population-level survival and weaker for individual prediction. Topics needing consultant framing: partial vs total comparison, how to state dissatisfaction, and younger-patient risk figures.",
+  "key_points": [
+    "Pooled registry data: about 82% of total knee replacements and 70% of partial replacements last 25 years (older implants, mostly non-UK registries).",
+    "NJR 2026: the most common total knee design had 5.22% revision at 20 years; some options under 2% at 10 years and under 4% at 15 years (verify against primary tables).",
+    "Younger age at surgery increases revision risk (about 5% lifetime risk over 70; higher in the 50s) - hip and knee combined in the main UK study.",
+    "Partial knee replacements have higher revision rates than total replacements in registries, but selection, function and ease of revision are debated.",
+    "Re-revision is more likely than first revision (about 15% at 10 years in NJR 2026) and more likely if the first revision happens early.",
+    "Most patients are satisfied (80-100% in many studies) but around 1 in 5 report dissatisfaction in one systematic review; expectations matter.",
+    "New pain, swelling, heat, fever or instability after a replacement needs prompt assessment."
+  ],
+  "sources": [
+    "How long does a knee replacement last? A systematic review and meta-analysis of case series and national registry reports with more than 15 years of follow-up - Evans JT, Walker RW, Evans JP, Blom AW, Sayers A, Whitehouse MR (Lancet, 2019). PMID: 30782341",
+    "The effect of patient age at intervention on risk of implant revision after total replacement of the hip or knee: a population-based cohort study - Bayliss LE et al. (Lancet, 2017). PMID: 28209371",
+    "National Joint Registry 23rd Annual Report 2026 - knee section (NJR, 2026). https://reports.njrcentre.org.uk/AR-Executive-Summary",
+    "Comparison of the 10-year outcomes of cemented and cementless unicompartmental knee replacements: data from the National Joint Registry - Mohammad HR, Matharu GS, Judge A, Murray DW (Acta Orthopaedica, 2020). PMID: 31635503",
+    "Patient Dissatisfaction Following Total Knee Arthroplasty: A Systematic Review of the Literature (J Arthroplasty, 2017). PMID: 28844632",
+    "Patient Satisfaction After Total Knee Replacement: A Systematic Review (HSS Journal, 2018). PMID: 29983663",
+    "Osteoarthritis in over 16s: diagnosis and management, NICE guideline NG226 (NICE, 2022). https://www.nice.org.uk/guidance/ng226"
+  ],
+  "target_audience": "Patients considering or living with a knee replacement in Lincolnshire, and referring GPs; patient-friendly blog plus technical companion article.",
+  "conflicting_findings": [
+    "Partial vs total replacement: registries show higher revision for partial replacements, but a single-centre cohort estimates lifetime revision risk lower than commonly assumed (15% at age 55) and surgeons disagree on suitability.",
+    "Satisfaction after total knee replacement ranges from 80-100% satisfied in many reviews to about 20% dissatisfied in another, depending on definition.",
+    "Evans 2019 notes all replacements may eventually fail, but lifetime revision risk is about 5% in over-70s: framing for patients is contested."
+  ],
+  "clinical_indications": [
+    "Hot, red, swollen knee with fever after a knee replacement: attend A&E (clinic-approved urgent advice wording).",
+    "New or worsening pain, swelling, instability or reduced movement after a replacement: contact the operating team promptly.",
+    "Calf pain, swelling, warmth or redness in one leg after surgery: attend A&E."
+  ],
+  "overall_evidence_grade": "Moderate Evidence",
+  "guideline_sources": [
+    "NICE NG226 Osteoarthritis in over 16s: diagnosis and management (Oct 2022) - covers non-surgical management and referral for joint replacement; no implant-longevity benchmark for knee."
+  ],
+  "evidence_gaps": [
+    "No UK registry data beyond about 20 years; 25-year figures use older implants and non-UK registries.",
+    "Knee-specific lifetime revision risk by age for current UK implants is not given in the sources reviewed.",
+    "Registry revision does not capture persistent pain or poor function; no registry-wide satisfaction rate found.",
+    "Primary NJR 2026 tables for 10/15/20-year TKR and UKR revision were not directly viewed; figures came from the web summary and need verification."
+  ],
+  "search_metadata": {
+    "search_date": "2026-11-29",
+    "pubmed_query": "(knee replacement OR arthroplasty) AND (survival OR revision) AND (registry OR systematic review OR meta-analysis)",
+    "pubmed_result_count": 0,
+    "note": "Manually researched via the lincoln-knee-clinic-blog-research skill in a human-supervised session; not from the automated pipeline. Searched via web search (PubMed, PMC, NJR, NICE pages), not the PubMed API, so pubmed_result_count is 0."
+  },
+  "pubmed_articles": [
+    {
+      "pmid": "30782341",
+      "title": "How long does a knee replacement last? A systematic review and meta-analysis of case series and national registry reports with more than 15 years of follow-up",
+      "authors": "Evans JT, Walker RW, Evans JP, Blom AW, Sayers A, Whitehouse MR",
+      "journal": "Lancet",
+      "pubdate": "2019 Feb 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30782341/"
+    },
+    {
+      "pmid": "28209371",
+      "title": "The effect of patient age at intervention on risk of implant revision after total replacement of the hip or knee: a population-based cohort study",
+      "authors": "Bayliss LE et al.",
+      "journal": "Lancet",
+      "pubdate": "2017 Apr 8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28209371/"
+    },
+    {
+      "pmid": "31635503",
+      "title": "Comparison of the 10-year outcomes of cemented and cementless unicompartmental knee replacements: data from the National Joint Registry for England, Wales, Northern Ireland and the Isle of Man",
+      "authors": "Mohammad HR, Matharu GS, Judge A, Murray DW",
+      "journal": "Acta Orthopaedica",
+      "pubdate": "2019 Oct 22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31635503/"
+    },
+    {
+      "pmid": "28844632",
+      "title": "Patient Dissatisfaction Following Total Knee Arthroplasty: A Systematic Review of the Literature",
+      "authors": "Authors not verified in session",
+      "journal": "J Arthroplasty",
+      "pubdate": "2017 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28844632/"
+    },
+    {
+      "pmid": "29983663",
+      "title": "Patient Satisfaction After Total Knee Replacement: A Systematic Review",
+      "authors": "Authors not verified in session",
+      "journal": "HSS Journal",
+      "pubdate": "2018 Jul",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29983663/"
+    }
+  ],
+  "source_method": "manual_skill_import"
+}
