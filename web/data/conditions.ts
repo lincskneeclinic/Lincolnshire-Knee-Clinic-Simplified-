@@ -145,7 +145,7 @@ export const conditionsData: Record<string, ConditionData> = {
       "Physical examination checking joint line tenderness, range of motion, and mechanical provocation tests"
     ],
     investigations: [
-      "MRI scan (the gold standard for visualizing meniscus tear size and position)",
+      "MRI scan (the most detailed imaging for visualising meniscus tear size and position)",
       "Standard X-rays (to check for joint degeneration or loose bony fragments)"
     ],
     treatments: [
@@ -316,7 +316,7 @@ export const conditionsData: Record<string, ConditionData> = {
     faqs: [
       {
         question: "Can exercise make patellofemoral pain worse?",
-        answer: "Only if overloaded. Appropriate, pain-free strengthening of the hips, glutes, and quadriceps is the primary cure and helps reduce joint stress."
+        answer: "Only if overloaded. Appropriate, pain-free strengthening of the hips, glutes, and quadriceps is the main treatment and helps reduce joint stress."
       },
       {
         question: "Do I need an MRI for patellofemoral pain?",

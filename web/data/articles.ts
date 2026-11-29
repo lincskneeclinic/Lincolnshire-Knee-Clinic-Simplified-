@@ -51,7 +51,7 @@ export const blogArticles: Record<string, ArticleContent> = {
     category: "knee-arthritis",
     categoryLabel: "Knee Arthritis",
     title: 'Best Exercises for Knee Arthritis: An Easy Patient Guide',
-    description: 'A comprehensive, clinically accurate guide to daily exercise routines, biomechanical protection, and photographic step-by-step instructions for knee osteoarthritis rehabilitation.',
+    description: 'A practical, evidence-informed guide to daily exercise routines, biomechanical protection, and photographic step-by-step instructions for knee osteoarthritis rehabilitation.',
     readTime: "10 min read",
     datePublished: "2026-08-01",
     author: "Mr Ricardo J Pacheco",
@@ -60,7 +60,7 @@ export const blogArticles: Record<string, ArticleContent> = {
     takeaways: [
       'Movement acts as natural joint lubrication by circulating synovial fluid.',
       'Strengthening key leg muscles distributes impact forces away from the worn knee joint.',
-      'Active exercise provides clinically proven pain reduction equivalent to over-the-counter painkillers.',
+      'Regular exercise is recommended by NICE as a core treatment and can reduce pain and improve function in knee osteoarthritis.',
       'Detailed step-by-step guides with photographic posture instructions prevent movement errors.',
       'Low-impact cardiovascular activities support general fitness while shielding the joint.',
     ],
@@ -70,7 +70,7 @@ export const blogArticles: Record<string, ArticleContent> = {
         content: 'When living with knee osteoarthritis (OA), the instinctive response to pain is joint rest. However, extensive clinical research—including meta-analyses published in the Cochrane Database of Systematic Reviews—demonstrates that structured, low-impact exercise is one of the most effective non-surgical treatments for relieving OA discomfort and preserving function. \n\nJoint movement triggers a process known as joint lubrication. Your knee is lined by the synovial membrane, which secretes synovial fluid—a thick, slippery fluid that nourishes articular cartilage and minimizes friction. Because cartilage lacks a direct blood supply, it relies on this fluid circulation to deliver essential nutrients and remove metabolic waste. When you stay inactive, this circulation decreases, leading to joint stiffness and cartilage degeneration. Regular movement acts like a pump, lubricating cartilage surfaces and allowing bones to glide smoothly without grinding.',
       },
       {
-        content: 'Exercise is the single most powerful conservative treatment for knee arthritis, providing clinically significant pain relief and functional improvements.',
+        content: 'Exercise is a core, first-line treatment for knee arthritis (NICE NG226), with benefits for pain and function.',
         isQuote: true,
       },
       {
@@ -123,7 +123,7 @@ export const blogArticles: Record<string, ArticleContent> = {
               },
       {
         heading: 'Low-Impact Cardiovascular Exercises',
-        content: 'In addition to targeted local strengthening, general cardiovascular fitness is a pillar of arthritis management. High-impact activities like running or jumping apply joint loads up to 5-7 times your body weight, which can aggravate arthritic joints. Low-impact cardiovascular exercises keep your heart healthy and muscles active while protecting your knee joints:\n\n- Stationary Cycling: Cycling provides continuous, non-impact range of motion. The pedal rotation gently pumps synovial fluid through the knee. Ensure the seat height is set so your knee has a slight bend (15 degrees) at the bottom of the pedal stroke to avoid over-stretching or excessive compression.\n- Water Therapy (Hydrotherapy): Walking in water or swimming is ideal because the buoyancy of water supports up to 80-90% of your body weight. This significantly reduces joint load while water resistance builds muscular strength.\n- Elliptical Trainer: The elliptical machine mimics the walking motion but eliminates the heel strike impact, making it a great alternative to treadmill walking.',
+        content: 'In addition to targeted local strengthening, general cardiovascular fitness is a pillar of arthritis management. High-impact activities like running or jumping apply joint loads up to 5-7 times your body weight, which can aggravate arthritic joints. Low-impact cardiovascular exercises keep your heart healthy and muscles active while protecting your knee joints:\n\n- Stationary Cycling: Cycling provides continuous, non-impact range of motion. The pedal rotation gently pumps synovial fluid through the knee. Ensure the seat height is set so your knee has a slight bend (15 degrees) at the bottom of the pedal stroke to avoid over-stretching or excessive compression.\n- Water Therapy (Hydrotherapy): Walking in water or swimming is ideal because the buoyancy of water supports a large part of your body weight, and more so in deeper water. This reduces joint load while water resistance builds muscular strength.\n- Elliptical Trainer: The elliptical machine mimics the walking motion but avoids the heel strike impact, making it a lower-impact alternative to treadmill walking.',
       },
       {
         content: 'If you experience joint swelling that is hot to the touch, sharp locking that prevents bending, or severe night pain, please halt exercises and contact our clinical team.',
@@ -141,7 +141,7 @@ export const blogArticles: Record<string, ArticleContent> = {
       },
       {
         question: 'Can exercise reverse structural cartilage wear?',
-        answer: 'While exercise cannot regenerate lost cartilage, it dramatically reduces symptoms, improves joint function, and delays or even prevent the need for surgical joint replacement by strengthening the surrounding muscles to take pressure off the bone-on-bone interfaces.',
+        answer: 'While exercise cannot regenerate lost cartilage, it can reduce symptoms and improve joint function. Strengthening the surrounding muscles helps take pressure off the joint and may help you stay active for longer, but it cannot be guaranteed to avoid the need for surgery.',
       },
     ],
     references: [
@@ -195,7 +195,7 @@ export const blogArticles: Record<string, ArticleContent> = {
               },
       {
         heading: 'Soothing Intra-Articular Injections',
-        content: "When oral pain relief and physical therapy are not enough to manage knee flares, intra-articular injections offer a highly targeted treatment option. These injections are performed directly into the joint space, often under ultrasound guidance to ensure exact placement:\n\n- Corticosteroid Injections: These are powerful anti-inflammatory agents that provide rapid, significant pain relief during severe flare-ups. While highly effective for short-term relief, their use is typically limited to 3-4 times a year to prevent cartilage thinning.\n- Hyaluronic Acid (Viscosupplementation): Hyaluronic acid is a natural component of synovial fluid. Injections of this gel-like lubricant help restore the joint's shock-absorbing properties, coat worn surfaces, and ease grinding aches over a 6-month period.\n- Platelet-Rich Plasma (PRP) Therapy: PRP utilizes concentrated growth factors harvested from the patient's own blood. These growth factors help reduce chronic inflammation, modulate joint chemistry, and promote a healing environment.\n- Hydrogel Injections (Arthrosamid): A modern, non-biodegradable hydrogel injection that integrates with the synovial membrane, providing a long-lasting protective cushion and friction-free glide within the joint cavity.",
+        content: "When oral pain relief and physical therapy are not enough to manage knee flares, intra-articular injections offer a highly targeted treatment option. These injections are performed directly into the joint space, often under ultrasound guidance to ensure exact placement:\n\n- Corticosteroid Injections: These are powerful anti-inflammatory agents that provide rapid, significant pain relief during severe flare-ups. While highly effective for short-term relief, their use is typically limited to 3-4 times a year to prevent cartilage thinning.\n- Hyaluronic Acid (Viscosupplementation): Hyaluronic acid is a natural component of synovial fluid. Injections of this gel-like lubricant help restore the joint's shock-absorbing properties, coat worn surfaces, and ease grinding aches over a 6-month period.\n- Platelet-Rich Plasma (PRP) Therapy: PRP utilizes concentrated growth factors harvested from the patient's own blood. These growth factors help reduce chronic inflammation, modulate joint chemistry, and promote a healing environment.\n- Hydrogel Injections (Arthrosamid): A modern, non-biodegradable hydrogel injection that integrates with the synovial membrane, providing a cushioning effect within the joint.",
       },
       {
         content: 'If your knee suddenly locks in a bent position, buckles while walking, or causes severe night pain, contact our clinic for a helpful specialist review.',

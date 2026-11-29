@@ -68,7 +68,7 @@ const INTEREST_CONTENT: Record<string, InterestContent> = {
   },
   "General Knee Health": {
     step0Body:
-      "Welcome to Lincolnshire Knee Clinic's patient updates. You'll hear from us with practical, clinically accurate guidance on keeping your knees healthy — from everyday joint care to knowing when a symptom needs a specialist opinion.\n\nOver the next week we'll send a couple of short, practical emails before your regular newsletter begins.",
+      "Welcome to Lincolnshire Knee Clinic's patient updates. You'll hear from us with practical, evidence-informed guidance on keeping your knees healthy — from everyday joint care to knowing when a symptom needs a specialist opinion.\n\nOver the next week we'll send a couple of short, practical emails before your regular newsletter begins.",
     step1Body:
       "### Should You Be Worried About Your Knee Symptoms?\n\nKnee pain is common, but knowing which symptoms are worth a specialist opinion — versus which usually settle on their own — can save a lot of unnecessary worry.\n\nWe've put together a plain-English guide to the most common knee symptoms and what they can indicate.",
     step2Body:
