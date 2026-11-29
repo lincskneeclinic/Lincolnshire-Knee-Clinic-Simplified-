@@ -134,11 +134,7 @@ export default function Contact() {
                   Administrative enquiries only. Please do not send confidential medical information or urgent clinical concerns via WhatsApp.
                 </span>
               </p>
-              <p>
-                <strong className="text-text-primary block">Correspondence Address:</strong>
-                Correspondence address available on request.
-              </p>
-            </div>
+</div>
           </div>
 
           <div className="bg-status-error-bg border border-status-error/20 text-status-error p-5 rounded-xl">

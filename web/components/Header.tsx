@@ -353,7 +353,7 @@ export const Header: React.FC = () => {
               variant="teal"
               onClick={() => setMobileMenuOpen(false)}
             >
-              Book Now
+              Book Appointment
             </Button>
           </div>
         </div>
