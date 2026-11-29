@@ -16,6 +16,7 @@ interface ReviewPlatformCardProps {
   reviewCount?: string;
   featuredReviews?: FeaturedReview[];
   platformUrl?: string | null;
+  hideFeaturedReviews?: boolean;
 }
 
 export const ReviewPlatformCard: React.FC<ReviewPlatformCardProps> = ({
@@ -25,6 +26,7 @@ export const ReviewPlatformCard: React.FC<ReviewPlatformCardProps> = ({
   reviewCount,
   featuredReviews = [],
   platformUrl = null,
+  hideFeaturedReviews = false,
 }) => {
   const isGoogle = platformName === "Google";
   const isIWG = platformName === "iWantGreatCare";
@@ -85,6 +87,7 @@ export const ReviewPlatformCard: React.FC<ReviewPlatformCardProps> = ({
         )}
 
         {/* Featured reviews list */}
+        {!hideFeaturedReviews && (
         <div className="space-y-4 mb-6">
           <span className="text-xs font-bold uppercase tracking-wider text-deep-navy block">
             Featured Reviews
@@ -110,6 +113,7 @@ export const ReviewPlatformCard: React.FC<ReviewPlatformCardProps> = ({
             </div>
           )}
         </div>
+        )}
       </div>
 
       <div className="border-t border-border-clinical/20 pt-4 mt-2">
