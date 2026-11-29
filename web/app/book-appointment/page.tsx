@@ -128,7 +128,7 @@ export default function BookAppointment() {
               className="bg-soft-blue border border-border-clinical/40 rounded-xl p-6 flex flex-col justify-between shadow-[0_4px_20px_rgba(8,47,73,0.02)]"
             >
               <div>
-                <h4 className="font-serif text-lg font-bold text-deep-navy mb-2">{clinic.name}</h4>
+                <h4 className="font-serif text-lg font-bold text-deep-navy mb-2">{clinic.name}, {clinic.town}</h4>
                 <p className="text-xs text-text-secondary mb-4 leading-relaxed font-semibold italic text-clinical-teal">
                   ⚠️ Reception manages the local diary. Call this clinic to arrange your appointment. The website does not confirm face-to-face bookings directly. Arrangements may differ by location.
                 </p>

@@ -27,7 +27,7 @@ export const ClinicInfoMapBlock: React.FC<ClinicInfoMapBlockProps> = ({
           Private Practice Location
         </span>
         <h2 className="font-serif text-xl md:text-2xl font-bold text-deep-navy mb-4 border-b border-border-clinical/30 pb-2">
-          {clinic.name}
+          {clinic.name}, {clinic.town}
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -159,6 +159,9 @@ export const ClinicInfoMapBlock: React.FC<ClinicInfoMapBlockProps> = ({
             {isActive ? "Viewing Map" : "Select on Map"}
           </Button>
         )}
+        <Button href={`/clinics/${clinic.id}`} variant="secondary" className="flex-1 min-w-[120px] text-xs py-2">
+          Full Details
+        </Button>
         <Button href={clinic.mapLink} target="_blank" rel="noopener noreferrer" variant="secondary" className="flex-1 min-w-[120px] text-xs py-2">
           Directions Link
         </Button>

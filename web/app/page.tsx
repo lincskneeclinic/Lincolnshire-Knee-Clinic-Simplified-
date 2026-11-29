@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Card } from "@/components/Card";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
-import { clinicLocations } from "@/data/clinics";
+import { clinicLocations, clinicTownList } from "@/data/clinics";
 import { GoogleReviewsBlock } from "@/components/GoogleReviewsBlock";
 import { getGoogleReviews } from "@/lib/googleReviews";
 
@@ -310,8 +310,8 @@ export default async function Home() {
               Our Clinical Locations
             </h2>
             <p className="font-sans text-base text-text-secondary leading-relaxed">
-              We consult face-to-face and administer injections at several private hospitals and clinics
-              across Lincolnshire.
+              We consult face-to-face and administer injections at private hospitals and clinics in{" "}
+              {clinicTownList()}.
             </p>
           </div>
 
@@ -322,12 +322,12 @@ export default async function Home() {
                   <span className="text-[10px] font-bold text-clinical-teal uppercase tracking-widest block mb-1">
                     Private Practice Location
                   </span>
-                  <h3 className="font-sans text-base font-bold text-deep-navy mb-2">{clinic.name}</h3>
+                  <h3 className="font-sans text-base font-bold text-deep-navy mb-2">{clinic.name}, {clinic.town}</h3>
                   <p className="text-xs text-text-secondary leading-relaxed mb-4">
                     {clinic.services}
                   </p>
                 </div>
-                <Link href={`/clinics#${clinic.id}`} className="text-xs font-bold text-clinical-teal hover:underline flex items-center gap-1">
+                <Link href={`/clinics/${clinic.id}`} className="text-xs font-bold text-clinical-teal hover:underline flex items-center gap-1">
                   View clinic details &gt;
                 </Link>
               </div>

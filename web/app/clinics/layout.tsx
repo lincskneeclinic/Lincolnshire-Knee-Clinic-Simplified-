@@ -1,17 +1,18 @@
 import { Metadata } from "next";
 import { SITE_URL } from "@/lib/site";
+import { clinicTownList } from "@/data/clinics";
+
+const DESC = `Mr Ricardo J Pacheco consults privately in ${clinicTownList()}. Find your most convenient Lincolnshire Knee Clinic location.`;
 
 export const metadata: Metadata = {
   title: "Private Practice Locations | Lincolnshire Knee Clinic",
-  description:
-    "Mr Ricardo J Pacheco consults privately at several independent hospitals and clinics across Lincolnshire and neighbouring regions. Find your most convenient location.",
+  description: DESC,
   alternates: {
     canonical: `${SITE_URL}/clinics`,
   },
   openGraph: {
     title: "Private Practice Locations | Lincolnshire Knee Clinic",
-    description:
-      "Mr Ricardo J Pacheco consults privately at several independent hospitals and clinics across Lincolnshire and neighbouring regions. Find your most convenient location.",
+    description: DESC,
     url: `${SITE_URL}/clinics`,
     type: "website",
     images: [
