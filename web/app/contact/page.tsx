@@ -134,19 +134,15 @@ export default function Contact() {
                   Administrative enquiries only. Please do not send confidential medical information or urgent clinical concerns via WhatsApp.
                 </span>
               </p>
-              <p>
-                <strong className="text-text-primary block">Correspondence Address:</strong>
-                Correspondence address available on request.
-              </p>
-            </div>
+</div>
           </div>
 
           <div className="bg-status-error-bg border border-status-error/20 text-status-error p-5 rounded-xl">
             <h3 className="font-serif text-base font-bold mb-2">Urgent Clinical Problems</h3>
             <p className="text-sm leading-relaxed text-text-secondary">
               Please do not use this contact form or email address for urgent medical problems.
-              Lincolnshire Knee Clinic does not provide emergency medical care. For life-threatening
-              symptoms call 999. For urgent non-life-threatening advice use NHS 111.
+              Lincolnshire Knee Clinic does not provide emergency care. In an emergency, call 999 or go to A&amp;E.
+              For urgent advice that is not life-threatening, use NHS 111.
             </p>
           </div>
         </div>
@@ -165,7 +161,7 @@ export default function Contact() {
               <div className="text-lg font-bold mb-2 text-deep-navy">✓ Thank you for your enquiry</div>
               <p className="text-sm leading-relaxed text-text-secondary">
                 Our medical secretary will respond within 24 to 48 business hours. For urgent clinical problems,
-                please do not wait for a reply — call 999 for emergencies or NHS 111 for urgent advice.
+                please do not wait for a reply. In an emergency, call 999 or go to A&amp;E; for urgent advice that is not life-threatening, use NHS 111.
               </p>
             </div>
           ) : (

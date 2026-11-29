@@ -71,7 +71,7 @@ export default function ClinicalKnowledgeHub() {
     {
       num: "5",
       title: "Arrange Assessment",
-      desc: "Book a face-to-face or video consultation with our specialist knee surgeon.",
+      desc: "Arrange a face-to-face consultation with our specialist knee surgeon.",
       href: "#booking-section",
       actionText: "Book Appointment",
     },

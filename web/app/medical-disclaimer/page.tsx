@@ -52,9 +52,7 @@ export default function MedicalDisclaimer() {
           3. Emergency and Urgent Care
         </h2>
         <p>
-          Lincolnshire Knee Clinic does not provide emergency medical assessments or treatment. If you think you may have a medical 
-          emergency, or are experiencing severe pain, infection symptoms, or post-surgical concerns, you must call 999 or contact 
-          NHS 111 immediately, or attend your nearest hospital emergency department.
+          Lincolnshire Knee Clinic does not provide emergency medical assessments or treatment. In an emergency, call 999 or go to A&E. For urgent advice that is not life-threatening, use NHS 111. See our urgent advice page for knee-specific warning signs.
         </p>
 
         {/* Governance Info */}

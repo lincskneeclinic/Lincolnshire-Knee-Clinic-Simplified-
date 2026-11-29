@@ -429,8 +429,8 @@ export default function Home() {
             Arrange Your Consultation
           </h2>
           <p className="font-sans text-base text-text-secondary leading-relaxed mb-8">
-            Appointments are booked through Google Calendar appointment schedules. Payment, where required,
-            is handled securely through Stripe. Contact our team for booking support.
+            Arrange your consultation by calling the clinic reception at your chosen hospital, messaging us on
+            WhatsApp (administrative enquiries only), or sending an enquiry through our contact form.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8 text-left">
@@ -443,7 +443,7 @@ export default function Home() {
             <div className="p-4 bg-soft-blue border border-border-clinical rounded-xl space-y-1">
               <div className="text-xs font-bold uppercase tracking-wider text-clinical-teal">🛡️ Private Insurance</div>
               <p className="text-xs text-text-secondary leading-relaxed">
-                Recognized by Bupa, AXA, Aviva &amp; Vitality. Obtain a pre-authorisation code before your appointment.
+                Recognised by Bupa, AXA, Aviva &amp; Vitality. Obtain a pre-authorisation code before your appointment.
               </p>
             </div>
             <div className="p-4 bg-soft-blue border border-border-clinical rounded-xl space-y-1">
@@ -456,10 +456,10 @@ export default function Home() {
 
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Button href="/book-appointment" variant="teal">
-              Book Online
+              How to Book
             </Button>
             <Button href="/contact" variant="secondary">
-              Contact Admin Support
+              Send an Enquiry
             </Button>
           </div>
         </div>

@@ -343,7 +343,7 @@ export const injectionsData: InjectionData[] = [
     category: "Arthrosamid® Injection",
     metaTitle: "Arthrosamid Knee Injection | Lincolnshire Knee Clinic",
     metaDescription: "Learn about Arthrosamid polyacrylamide hydrogel injections. Factual patient guidance on joint cushioning, suitability, and long-term clinical evidence.",
-    description: "Arthrosamid® is a non-biodegradable polyacrylamide hydrogel injection designed for patients with knee osteoarthritis. Unlike other injections that are gradually absorbed by the body, this hydrogel is designed to permanently integrate with the synovial membrane (the joint lining) to provide structural cushioning and reduce friction.",
+    description: "Arthrosamid® is a non-biodegradable polyacrylamide hydrogel injection designed for patients with knee osteoarthritis. Unlike other injections that are gradually absorbed by the body, this hydrogel is designed to integrate with the synovial membrane (the joint lining) to provide structural cushioning and reduce friction.",
     howItWorks: "Once injected, the hydrogel integrates with the synovial membrane of the knee joint. This integration aims to cushion the joint, restore lubrication, and reduce joint stiffness. Because it is non-biodegradable, the structural effect is intended to persist. Long-term clinical evidence continues to develop, and patient suitability is evaluated through a specialist consultation.",
     whoConsidered: [
       "Patients with confirmed knee osteoarthritis who have not obtained sufficient pain relief from other non-surgical options.",

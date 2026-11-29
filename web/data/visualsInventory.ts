@@ -11,7 +11,7 @@ export const visualsInventory: VisualAsset[] = [
     type: "anatomy",
     imagePath: "/images/conditions/knee-arthritis-overview.png",
     altText: "Diagram of a knee joint with osteoarthritis, highlighting loss of articular cartilage, joint space narrowing, and bone spurs.",
-    caption: "Anatomical changes associated with osteoarthritis of the knee, showing cartridge degradation.",
+    caption: "Anatomical changes associated with osteoarthritis of the knee, showing cartilage degradation.",
     placeholderLabel: "Medical illustration pending",
     status: "approved",
     priority: "high",

@@ -1,6 +1,6 @@
 import { getStoreValue, setStoreValue } from "./dataStore";
 import { createAdminClient } from "./supabase/admin";
-import { type ArticleContent } from "@/data/articles";
+import { type ArticleContent, HIDDEN_TEMPLATED_ARTICLE_SLUGS } from "@/data/articles";
 
 // Articles live as static entries in data/articles.ts (title, body, images, etc. are
 // authored/edited via code changes and a redeploy, same as the rest of the site).
@@ -20,7 +20,8 @@ export async function getRemovedArticles(): Promise<Record<string, string>> {
 }
 
 export async function getRemovedArticleSlugs(): Promise<string[]> {
-  return Object.keys(await getRemovedArticles());
+  const removed = Object.keys(await getRemovedArticles());
+  return Array.from(new Set([...removed, ...HIDDEN_TEMPLATED_ARTICLE_SLUGS]));
 }
 
 export async function removeArticleFromEducationHub(slug: string): Promise<void> {

@@ -175,13 +175,6 @@ export const Footer: React.FC = () => {
             Clinic Contact
           </h4>
           <div className="text-sm text-[#BFD0DA] flex flex-col gap-3 font-medium">
-            <div className="flex items-start gap-2.5">
-              <svg className="w-4 h-4 text-clinical-teal shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
-              <span className="text-sm text-[#F0F6F8] font-semibold">Correspondence address available on request.</span>
-            </div>
             <div className="flex items-center gap-2.5">
               <svg className="w-4 h-4 text-clinical-teal shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -197,7 +190,7 @@ export const Footer: React.FC = () => {
           </div>
           <div className="text-xs text-status-error bg-status-error-bg border border-status-error/10 p-3 rounded-lg mt-1">
             <span className="font-bold block text-status-error">Emergency Notice:</span>
-            Lincolnshire Knee Clinic does not provide emergency care. In an emergency dial 999; for urgent concerns, call 111.
+            Lincolnshire Knee Clinic does not provide emergency care. In an emergency, call 999 or go to A&amp;E. For urgent advice that is not life-threatening, use NHS 111.
           </div>
         </div>
 

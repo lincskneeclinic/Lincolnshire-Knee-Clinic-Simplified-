@@ -48,8 +48,7 @@ export const CommunityDisclaimerBlock: React.FC<CommunityDisclaimerBlockProps> =
         here. Read our{" "}
         <Link href="/urgent-advice" className="font-semibold text-clinical-teal underline hover:text-deep-navy">
           urgent advice guidance
-        </Link>{" "}
-        or contact emergency services (999) or NHS 111 immediately.
+        </Link>. In an emergency, call 999 or go to A&amp;E. For urgent advice that is not life-threatening, use NHS 111.
       </p>
       <p className="text-text-secondary">
         If you see a post or reply that seems inappropriate, medically risky, or breaches

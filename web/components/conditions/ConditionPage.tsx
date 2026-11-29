@@ -732,7 +732,7 @@ export const ConditionPage = async ({ slug }: ConditionPageProps) => {
             </Button>
           </div>
           <p className="text-[11px] text-text-muted italic mt-3 max-w-md mx-auto">
-            Face-to-face appointments are arranged through the reception team at the chosen clinic. Video consultations use Google Calendar where available.
+            Face-to-face appointments are arranged through the reception team at the chosen clinic.
           </p>
         </div>
       </section>

@@ -41,7 +41,7 @@ export default function PrivacyPolicy() {
           </h2>
           <p>
             The data controller responsible for your personal data is{" "}
-            <strong>Lincolnshire Knee Clinic</strong> (correspondence address available on request).
+            <strong>Lincolnshire Knee Clinic</strong> (contact: info@lincsknee.com).
           </p>
           <p className="mt-2">
             If you have any questions about this privacy policy, wish to exercise your data rights, or would

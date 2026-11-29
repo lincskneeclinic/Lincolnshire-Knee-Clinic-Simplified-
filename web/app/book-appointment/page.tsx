@@ -49,7 +49,7 @@ export default function BookAppointment() {
           <div className="text-xs font-bold uppercase tracking-wider text-clinical-teal">🛡️ Private Insurance</div>
           <h4 className="font-bold text-deep-navy text-sm">Bupa, AXA, Aviva &amp; Vitality</h4>
           <p className="text-xs text-text-secondary leading-relaxed">
-            Recognized by all major UK private health insurers. Obtain a pre-authorisation code from your provider prior to your appointment.
+            Recognised by all major UK private health insurers. Obtain a pre-authorisation code from your provider prior to your appointment.
           </p>
         </div>
         <div className="p-4 bg-white border border-clinical-teal/40 bg-pale-clinical-blue/40 rounded-xl shadow-xs space-y-1">
@@ -72,7 +72,7 @@ export default function BookAppointment() {
           <div>
             <p className="font-bold text-deep-navy text-sm mb-0.5">Need help booking?</p>
             <p className="text-xs text-text-secondary">
-              Our team can assist with booking enquiries by telephone or WhatsApp. Administrative enquiries only — please do not send medical details via WhatsApp.
+              Our team can assist with booking enquiries by telephone, WhatsApp or our <a href="/contact" className="text-clinical-teal hover:underline font-semibold">enquiry form</a>. Administrative enquiries only — please do not send medical details via WhatsApp or the form.
             </p>
           </div>
         </div>
@@ -187,8 +187,7 @@ export default function BookAppointment() {
       <div className="bg-status-error-bg border border-status-error/20 text-status-error p-5 rounded-xl my-8">
         <h3 className="font-serif text-base font-bold mb-2">Urgent Appointments</h3>
         <p className="text-sm leading-relaxed text-text-secondary">
-          Lincolnshire Knee Clinic does not provide emergency medical services.
-          If you are experiencing urgent symptoms, severe joint pain, or suspected infection, please dial 999 or call NHS 111 immediately. You can review detailed instructions on our{" "}
+          Lincolnshire Knee Clinic does not provide emergency care. In an emergency, call 999 or go to A&amp;E. For urgent advice that is not life-threatening, use NHS 111. You can review detailed instructions on our{" "}
           <a href="/urgent-advice" className="text-status-error hover:underline font-bold">
             Urgent Advice
           </a>{" "}

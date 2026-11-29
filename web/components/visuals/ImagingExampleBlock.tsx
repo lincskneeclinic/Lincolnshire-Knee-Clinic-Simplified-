@@ -30,17 +30,6 @@ export const ImagingExampleBlock: React.FC<ImagingExampleBlockProps> = ({
     <figure className={`space-y-4 ${className}`}>
       {/* Radiology View Frame (Dark mode lightbox appearance) */}
       <div className="relative overflow-hidden rounded-xl bg-[#030712] border-2 border-[#1F2937] p-2 shadow-lg">
-        {/* Top Console Bar */}
-        <div className="flex items-center justify-between border-b border-[#1F2937] pb-2 mb-2 px-2 text-[10px] font-sans font-bold text-gray-400">
-          <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-red-600 animate-pulse"></span>
-            <span className="uppercase tracking-widest">LKC Imaging Console v1.0</span>
-          </div>
-          <div className="text-right uppercase">
-            <span>Status: {asset.clinicalReviewStatus.replace(/-/g, " ")}</span>
-          </div>
-        </div>
-
         {isApproved ? (
           <div className="relative w-full h-[320px] md:h-[420px] bg-black">
             <Image
@@ -132,11 +121,7 @@ export const ImagingExampleBlock: React.FC<ImagingExampleBlockProps> = ({
       </div>
 
       <VisualCaption>
-        {asset.caption}. {asset.annotations && asset.annotations.length > 0 && (
-          <span className="text-[10px] uppercase font-bold text-clinical-teal tracking-wider ml-1 not-italic">
-            (Weight-bearing views are standard diagnostic protocols)
-          </span>
-        )}
+        {asset.caption}
       </VisualCaption>
 
       {/* Render annotation legends on light container for WCAG contrast compliance */}
