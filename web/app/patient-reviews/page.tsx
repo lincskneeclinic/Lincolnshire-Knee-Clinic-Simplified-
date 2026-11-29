@@ -5,13 +5,16 @@ import { PageHeader } from "@/components/PageHeader";
 import { ReviewPlatformCard } from "@/components/ReviewPlatformCard";
 import { MedicalDisclaimerBlock } from "@/components/MedicalDisclaimerBlock";
 import { Button } from "@/components/Button";
+import { GoogleReviewsBlock } from "@/components/GoogleReviewsBlock";
+import { getGoogleReviews } from "@/lib/googleReviews";
 
 export const metadata: Metadata = {
   title: "Patient Reviews | Lincolnshire Knee Clinic",
   description: "Read verified patient reviews and experiences for Lincolnshire Knee Clinic from trusted independent review platforms.",
 };
 
-export default function PatientReviewsPage() {
+export default async function PatientReviewsPage() {
+  const googleReviews = await getGoogleReviews();
   return (
     <div className="max-w-7xl mx-auto px-4 md:px-8 py-10 md:py-16 font-sans">
       <Breadcrumbs items={[{ label: "Patient Reviews" }]} />
@@ -51,12 +54,18 @@ export default function PatientReviewsPage() {
       {/* Featured Patient Comments */}
       <div className="bg-white border border-border-clinical rounded-xl p-6 md:p-8 my-8 shadow-sm">
         <h3 className="font-serif text-xl font-bold text-deep-navy mb-4">Featured Patient Comments</h3>
-        <p className="text-sm text-text-secondary leading-relaxed mb-6">
-          Selected comments from our patient satisfaction reviews will be featured here as genuine feedback is published on independent platforms.
-        </p>
-        <div className="border border-dashed border-border-clinical/80 p-6 rounded-lg text-center text-xs text-text-muted italic bg-warm-off-white/20">
-          Featured patient comments will appear here once verified testimonials are published on our review platforms.
-        </div>
+        {googleReviews && googleReviews.reviews.length > 0 ? (
+          <GoogleReviewsBlock data={googleReviews} limit={5} />
+        ) : (
+          <>
+            <p className="text-sm text-text-secondary leading-relaxed mb-6">
+              Selected comments from our patient satisfaction reviews will be featured here as genuine feedback is published on independent platforms.
+            </p>
+            <div className="border border-dashed border-border-clinical/80 p-6 rounded-lg text-center text-xs text-text-muted italic bg-warm-off-white/20">
+              Featured patient comments will appear here once verified testimonials are published on our review platforms.
+            </div>
+          </>
+        )}
       </div>
 
       {/* How Reviews Are Collected */}
