@@ -6,6 +6,8 @@ import { Button } from "@/components/Button";
 import { Card } from "@/components/Card";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { clinicLocations } from "@/data/clinics";
+import { GoogleReviewsBlock } from "@/components/GoogleReviewsBlock";
+import { getGoogleReviews } from "@/lib/googleReviews";
 
 export const metadata: Metadata = {
   title: "Lincolnshire Knee Clinic | Consultant-Led Knee Care",
@@ -36,7 +38,8 @@ export const metadata: Metadata = {
   },
 };
 
-export default function Home() {
+export default async function Home() {
+  const googleReviews = await getGoogleReviews();
   return (
     <div className="flex flex-col min-h-screen">
       {/* Structured Data: sitewide MedicalClinic/Organization schema now lives in app/layout.tsx */}
@@ -348,6 +351,16 @@ export default function Home() {
             </p>
           </div>
 
+          {googleReviews && googleReviews.reviews.length > 0 ? (
+            <div className="max-w-4xl mx-auto">
+              <GoogleReviewsBlock data={googleReviews} limit={3} />
+              <div className="text-center mt-6">
+                <Button href="/patient-reviews" variant="secondary">
+                  Read more patient reviews
+                </Button>
+              </div>
+            </div>
+          ) : (
           <div className="max-w-2xl mx-auto bg-soft-blue border border-border-clinical/30 rounded-xl p-6 md:p-8 text-center shadow-[0_4px_20px_rgba(8,47,73,0.02)] animate-fadeIn">
             <div className="flex items-center justify-center gap-4 mb-4">
               <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center border border-border-clinical text-[#4285F4] font-bold shrink-0 shadow-sm animate-fadeIn" title="Google Reviews">
@@ -365,6 +378,7 @@ export default function Home() {
               Read Our Patient Feedback Policy
             </Button>
           </div>
+          )}
         </div>
       </section>
 
