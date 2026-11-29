@@ -49,7 +49,7 @@ export const MedicalDisclaimerBlock: React.FC<MedicalDisclaimerBlockProps> = ({
             >
               urgent advice
             </Link>{" "}
-            guidance or contact emergency services immediately (dial 999 or NHS 111).
+            guidance. In an emergency, call 999 or go to A&amp;E. For urgent advice that is not life-threatening, use NHS 111.
           </p>
         </div>
       </div>

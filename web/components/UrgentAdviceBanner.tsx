@@ -42,16 +42,14 @@ export const UrgentAdviceBanner: React.FC<UrgentAdviceBannerProps> = ({
             </Link>
             {showDetails && (
               <span className="hidden lg:inline ml-2 text-text-secondary">
-                Lincolnshire Knee Clinic does not provide emergency medical care.
-                For life-threatening symptoms call 999. For urgent non-life-threatening advice use NHS 111.
+                Lincolnshire Knee Clinic does not provide emergency care. In an emergency, call 999 or go to A&amp;E. For urgent advice that is not life-threatening, use NHS 111.
               </span>
             )}
           </div>
         </div>
         {showDetails && (
           <div className="lg:hidden text-[10px] md:text-xs text-text-secondary mt-0.5 md:mt-0 border-t border-[#FAD8D8]/40 pt-0.5 md:border-0 md:pt-0">
-            Lincolnshire Knee Clinic does not provide emergency medical care.
-            For life-threatening symptoms call 999. For urgent non-life-threatening advice use NHS 111.
+            Lincolnshire Knee Clinic does not provide emergency care. In an emergency, call 999 or go to A&amp;E. For urgent advice that is not life-threatening, use NHS 111.
           </div>
         )}
       </div>

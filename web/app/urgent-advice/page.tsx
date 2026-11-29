@@ -57,70 +57,84 @@ export default function UrgentAdvice() {
       </div>
 
       <div className="space-y-8">
-        <div className="bg-soft-blue border border-transparent rounded-xl p-6 md:p-8 shadow-[0_4px_20px_rgba(8,47,73,0.02)]">
-          <h3 className="font-serif text-lg md:text-xl font-bold text-deep-navy mb-3">
-            Life-Threatening Emergency?
-          </h3>
-          <p className="text-text-primary text-base leading-relaxed mb-4">
-            If you or someone else is experiencing a life-threatening medical emergency, call 999
-            immediately or go to your nearest Emergency Department (A&E).
-          </p>
-          <span className="inline-block bg-status-error text-white font-bold text-sm px-3 py-1 rounded-xl">
-            Dial 999
-          </span>
-        </div>
+        <Section
+          title="Call 999 or go to A&E now if you have"
+          badge="Emergency"
+          items={[
+            "An open wound, visible bone, or an obvious deformity or dislocation after an injury",
+            "A cold, pale, blue or numb foot or leg, or loss of feeling or movement below the knee",
+            "A hot, red, swollen knee with fever, shivering or feeling very unwell (possible joint infection, which needs same-day hospital assessment)",
+            "Sudden severe pain and you cannot put weight on the leg after an injury",
+          ]}
+        />
 
-        <div className="bg-soft-blue border border-transparent rounded-xl p-6 md:p-8 shadow-[0_4px_20px_rgba(8,47,73,0.02)]">
-          <h3 className="font-serif text-lg md:text-xl font-bold text-deep-navy mb-3">
-            Urgent Symptoms (Non-Life-Threatening)?
-          </h3>
-          <p className="text-text-primary text-base leading-relaxed mb-4">
-            If you have severe knee pain, cannot put weight on the leg, have a badly swollen or
-            deformed knee, or have a fever, redness, or heat around the joint, seek urgent medical
-            advice via NHS 111.
-          </p>
-          <div className="flex gap-4">
-            <a
-              href="https://111.nhs.uk"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center bg-clinical-blue hover:bg-deep-navy text-white font-semibold text-sm px-4 py-2 rounded-xl transition-colors"
-            >
-              NHS 111 Online
-            </a>
-            <span className="inline-flex items-center text-text-primary font-bold text-sm">
-              Or Call 111
-            </span>
-          </div>
-        </div>
+        <Section
+          title="Use NHS 111 the same day if"
+          badge="Urgent, not life-threatening"
+          items={[
+            "Knee pain is getting rapidly worse or is not controlled by your usual pain relief",
+            "Your knee has newly locked, or you cannot straighten it",
+            "Swelling, redness or warmth is increasing but you otherwise feel well",
+          ]}
+          footer={
+            <div className="flex gap-4 mt-4">
+              <a
+                href="https://111.nhs.uk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center bg-clinical-blue hover:bg-deep-navy text-white font-semibold text-sm px-4 py-2 rounded-xl transition-colors"
+              >
+                NHS 111 Online
+              </a>
+              <span className="inline-flex items-center text-text-primary font-bold text-sm">
+                Or call 111
+              </span>
+            </div>
+          }
+        />
 
-        <div className="bg-soft-blue border border-transparent rounded-xl p-6 md:p-8 shadow-[0_4px_20px_rgba(8,47,73,0.02)]">
-          <h3 className="font-serif text-lg md:text-xl font-bold text-deep-navy mb-3">
-            Recent Post-Surgery Concerns?
-          </h3>
-          <p className="text-text-primary text-base leading-relaxed">
-            If you have recently had surgery and are concerned about:
-          </p>
-          <ul className="list-disc pl-5 my-3 text-text-secondary text-sm md:text-base space-y-1">
-            <li>Increasing or unmanageable pain</li>
-            <li>Wound leakage, discharge, or splitting</li>
-            <li>Fever, chills, or persistent sweating</li>
-            <li>Swelling, redness, or tenderness in your calf muscle</li>
-            <li>Chest pain, shortness of breath, or difficulty breathing</li>
-          </ul>
-          <p className="text-text-primary text-base leading-relaxed mt-4">
-            Please contact the specific hospital ward where your surgery was performed, call your
-            clinical team directly using the numbers provided in your discharge paperwork, or seek
-            urgent medical help immediately via NHS 111 or 999.
-          </p>
-        </div>
+        <Section
+          title="If you have recently had knee surgery"
+          badge="After surgery"
+          items={[
+            "Calf pain, swelling, warmth or redness in one leg (possible blood clot): attend A&E",
+            "Chest pain or difficulty breathing (possible clot on the lung): call 999",
+            "Wound leakage or splitting, fever or chills, or increasing pain: contact the hospital ward or your clinical team using the numbers in your discharge paperwork during working hours. Out of hours, attend A&E",
+          ]}
+        />
 
         {/* Governance Info */}
         <div className="mt-8 pt-6 border-t border-border-clinical/30 text-xs text-text-muted space-y-1">
           <p className="font-bold text-text-secondary">Clinical Safety & Triage Guidance</p>
-          <p>Reviewed by: Mr Ricardo J Pacheco, FRCS (Tr & Orth)</p>
+          <p>Reviewed by: Mr Ricardo J Pacheco, FRCS (Tr & Orth), GMC 4145976</p>
+          <p>Last reviewed: 29 November 2026</p>
         </div>
       </div>
     </div>
+  );
+}
+
+function Section({
+  title,
+  badge,
+  items,
+  footer,
+}: {
+  title: string;
+  badge: string;
+  items: string[];
+  footer?: React.ReactNode;
+}) {
+  return (
+    <section className="bg-soft-blue border border-transparent rounded-xl p-6 md:p-8 shadow-[0_4px_20px_rgba(8,47,73,0.02)]">
+      <p className="text-xs font-bold uppercase tracking-wider text-text-muted mb-1">{badge}</p>
+      <h2 className="font-serif text-lg md:text-xl font-bold text-deep-navy mb-3">{title}</h2>
+      <ul className="list-disc pl-5 text-text-primary text-base leading-relaxed space-y-1.5">
+        {items.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+      {footer}
+    </section>
   );
 }

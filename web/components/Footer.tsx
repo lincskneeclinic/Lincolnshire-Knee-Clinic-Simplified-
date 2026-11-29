@@ -197,7 +197,7 @@ export const Footer: React.FC = () => {
           </div>
           <div className="text-xs text-status-error bg-status-error-bg border border-status-error/10 p-3 rounded-lg mt-1">
             <span className="font-bold block text-status-error">Emergency Notice:</span>
-            Lincolnshire Knee Clinic does not provide emergency care. In an emergency dial 999; for urgent concerns, call 111.
+            Lincolnshire Knee Clinic does not provide emergency care. In an emergency, call 999 or go to A&amp;E. For urgent advice that is not life-threatening, use NHS 111.
           </div>
         </div>
 

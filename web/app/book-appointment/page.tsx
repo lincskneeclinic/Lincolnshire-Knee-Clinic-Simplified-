@@ -187,8 +187,7 @@ export default function BookAppointment() {
       <div className="bg-status-error-bg border border-status-error/20 text-status-error p-5 rounded-xl my-8">
         <h3 className="font-serif text-base font-bold mb-2">Urgent Appointments</h3>
         <p className="text-sm leading-relaxed text-text-secondary">
-          Lincolnshire Knee Clinic does not provide emergency medical services.
-          If you are experiencing urgent symptoms, severe joint pain, or suspected infection, please dial 999 or call NHS 111 immediately. You can review detailed instructions on our{" "}
+          Lincolnshire Knee Clinic does not provide emergency care. In an emergency, call 999 or go to A&amp;E. For urgent advice that is not life-threatening, use NHS 111. You can review detailed instructions on our{" "}
           <a href="/urgent-advice" className="text-status-error hover:underline font-bold">
             Urgent Advice
           </a>{" "}
