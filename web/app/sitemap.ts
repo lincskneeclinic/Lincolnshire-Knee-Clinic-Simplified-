@@ -5,6 +5,7 @@ import { symptomsData } from "@/data/symptoms";
 import { treatmentsData } from "@/data/treatments";
 import { injectionsData } from "@/data/injections";
 import { SITE_URL } from "@/lib/site";
+import { clinicLocations } from "@/data/clinics";
 import { getRemovedArticleSlugs, getDynamicArticles } from "@/lib/educationArticles";
 
 export const revalidate = 300;
@@ -58,6 +59,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       url: `${baseUrl}${route}`,
       changeFrequency: "monthly" as const,
       priority: route === "" ? 1.0 : 0.8,
+    })),
+    ...clinicLocations.map((clinic) => ({
+      url: `${baseUrl}/clinics/${clinic.id}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
     })),
     ...conditionSlugs.map((slug) => ({
       url: `${baseUrl}/conditions/${slug}`,

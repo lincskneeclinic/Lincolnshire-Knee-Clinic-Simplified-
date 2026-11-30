@@ -3,10 +3,9 @@
 import React, { useState } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
-import { clinicLocations, ClinicLocation } from "@/data/clinics";
+import { clinicLocations, ClinicLocation, clinicTownList } from "@/data/clinics";
 import { ClinicInfoMapBlock } from "@/components/visuals/ClinicInfoMapBlock";
 import { Button } from "@/components/Button";
-import { SITE_URL } from "@/lib/site";
 
 export default function Clinics() {
   const [selectedClinic, setSelectedClinic] = useState<ClinicLocation>(clinicLocations[0]);
@@ -20,46 +19,14 @@ export default function Clinics() {
     }
   };
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": clinicLocations.map((clinic) => ({
-      "@type": "MedicalClinic",
-      "@id": `${SITE_URL}/clinics#${clinic.id}`,
-      "name": clinic.name,
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": clinic.address.split(",")[0],
-        "addressLocality": clinic.address.split(",")[1]?.trim() || "",
-        "addressRegion": "Lincolnshire",
-        "postalCode": clinic.address.split(",").pop()?.trim() || "",
-        "addressCountry": "UK"
-      },
-      "telephone": clinic.phone,
-      "url": `${SITE_URL}/clinics`,
-      "image": `${SITE_URL}/brand/lkc-logo-k-transparent.png`,
-      "medicalSpecialty": "Orthopaedic",
-      "availableService": [
-        {
-          "@type": "MedicalTherapy",
-          "name": "Knee Surgery Consultations"
-        },
-        {
-          "@type": "MedicalTherapy",
-          "name": "Joint Injections"
-        }
-      ]
-    }))
-  };
-
   return (
     <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-8 py-10 md:py-16 font-sans">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Breadcrumbs items={[{ label: "Clinics" }]} />
 
       <PageHeader
         category="Practising Privileges & Professional Affiliations"
         title="Private Practice Locations"
-        subtitle="Mr Ricardo J Pacheco consults privately at several independent hospitals and clinics across Lincolnshire and neighbouring regions. He holds practising privileges and professional affiliations at these locations, allowing patients to choose the most convenient location for their consultation."
+        subtitle={`Mr Ricardo J Pacheco consults privately in ${clinicTownList()}. He holds practising privileges and professional affiliations at these locations, allowing patients to choose the most convenient location for their consultation.`}
       />
 
       {/* Main Grid: Cards on the Left, Interactive Directory on the Right */}
@@ -100,7 +67,7 @@ export default function Clinics() {
                         : "bg-white text-text-secondary border-border-clinical hover:bg-pale-clinical-blue"
                     }`}
                   >
-                    {clinic.name.replace(" Hospital", "").replace(" Private", "")}
+                    {clinic.town}
                   </button>
                 ))}
               </div>
@@ -131,7 +98,7 @@ export default function Clinics() {
 
               {/* Active Clinic Details summary in Sidebar */}
               <div className="mt-4 p-3 bg-white/70 border border-border-clinical/30 rounded-lg text-xs">
-                <p className="font-bold text-deep-navy mb-1">{selectedClinic.name}</p>
+                <p className="font-bold text-deep-navy mb-1">{selectedClinic.name}, {selectedClinic.town}</p>
                 <p className="text-text-secondary leading-relaxed">{selectedClinic.address}</p>
                 <p className="text-text-muted mt-1 font-semibold">Tel: {selectedClinic.phone}</p>
               </div>

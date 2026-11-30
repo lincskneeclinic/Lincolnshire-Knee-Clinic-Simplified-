@@ -14,7 +14,7 @@ import "@fontsource/source-serif-4/700.css";
 import "./globals.css";
 import { LayoutShell } from "@/components/LayoutShell";
 import { SITE_URL } from "@/lib/site";
-import { clinicLocations } from "@/data/clinics";
+import { clinicLocations, clinicSchema, clinicTownList } from "@/data/clinics";
 
 // Bounds how long a static page's cached HTML (and the CDN's copy of it) can
 // possibly stay stale after a deploy. Without this, Next.js's default for a
@@ -73,23 +73,21 @@ const organizationJsonLd = {
   "@graph": [
     {
       "@type": "MedicalClinic",
+      "@id": `${SITE_URL}/#organization`,
       name: "Lincolnshire Knee Clinic",
       url: SITE_URL,
       telephone: "07770 473437",
       medicalSpecialty: "Orthopedic",
-      areaServed: "Lincolnshire",
+      description: `Consultant-led knee care with private clinics in ${clinicTownList()}.`,
+      areaServed: clinicLocations.map((c) => ({ "@type": "City", name: c.town })),
       founder: {
         "@type": "Person",
         name: "Mr Ricardo J Pacheco",
         jobTitle: "Consultant Trauma & Orthopaedic Surgeon",
       },
-      department: clinicLocations.map((clinic) => ({
-        "@type": "MedicalClinic",
-        name: clinic.name,
-        address: clinic.address,
-        telephone: clinic.phone,
-      })),
+      location: clinicLocations.map((c) => ({ "@id": `${SITE_URL}/clinics/${c.id}#clinic` })),
     },
+    ...clinicLocations.map((c) => clinicSchema(c, SITE_URL)),
   ],
 };
 
