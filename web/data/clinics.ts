@@ -84,7 +84,7 @@ export const clinicLocations: ClinicLocation[] = [
     street: "Thorne Road",
     postcode: "DN2 5TH",
     address: "Thorne Road, Doncaster, South Yorkshire, DN2 5TH",
-    phone: "01302 730300",
+    phone: "01302 430235",
     email: "info@lincsknee.com",
     services: "Consultations, Joint Injections, Surgical Procedures, Diagnostic Referrals",
     parking: "On-site patient parking available.",
@@ -97,7 +97,7 @@ export const clinicLocations: ClinicLocation[] = [
     disabledAccess: "Step-free patient routes and clinical rooms.",
     accessibleEntrance: "Flat accessible entry with automated doors.",
     liftInformation: "No lift required - all consulting rooms are ground level.",
-    receptionContact: "01302 730300",
+    receptionContact: "01302 430235",
     consultationNotes: "Follow signs for Outpatients Reception. Free parking is registered at reception."
   },
   {
@@ -108,7 +108,7 @@ export const clinicLocations: ClinicLocation[] = [
     street: "Nettleham Road",
     postcode: "LN2 1QU",
     address: "Nettleham Road, Lincoln, Lincolnshire, LN2 1QU",
-    phone: "01522 578000",
+    phone: "01522 712420",
     email: "info@lincsknee.com",
     services: "Consultations, Joint Injections, Surgical Procedures, Diagnostic Referrals",
     parking: "On-site patient parking available.",
@@ -120,7 +120,7 @@ export const clinicLocations: ClinicLocation[] = [
     mapEmbedCode: `<iframe width="100%" height="100%" style="border:0;" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Lincoln%20Private%20Hospital%20Nettleham%20Road%20Lincoln%20LN2%201QU&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed" title="Lincoln Private Hospital Google Map Embed"></iframe>`,
     disabledAccess: "Accessible parking bays and step-free routes.",
     accessibleEntrance: "Low-slope ramped access to main doors.",
-    receptionContact: "01522 578000"
+    receptionContact: "01522 712420"
   }
 ];
 
