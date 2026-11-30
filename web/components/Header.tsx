@@ -49,7 +49,8 @@ export const Header: React.FC = () => {
     { name: "Treatments", href: "/treatments" },
     { name: "Injections", href: "/injections" },
     { name: "Diagnostics", href: "/diagnostics" },
-    { name: "Education & Blog", href: "/education" },
+    { name: "Recovery", href: "/recovery" },
+    { name: "Education", href: "/education" },
     { name: "Clinics", href: "/clinics" },
     { name: "Contact", href: "/contact" },
   ];
@@ -61,12 +62,14 @@ export const Header: React.FC = () => {
     { name: "Treatments", href: "/treatments" },
     { name: "Injections", href: "/injections" },
     { name: "Diagnostics", href: "/diagnostics" },
-    { name: "Education & Blog", href: "/education" },
+    { name: "Recovery", href: "/recovery" },
+    { name: "Education", href: "/education" },
     { name: "Clinics", href: "/clinics" },
   ];
 
   const utilityNavigation = [
     { name: "Urgent Advice", href: "/urgent-advice", urgent: true },
+    { name: "About", href: "/about" },
     { name: "Community", href: "/community" },
     { name: "Contact", href: "/contact" },
   ];
@@ -337,6 +340,9 @@ export const Header: React.FC = () => {
               Urgent Advice
             </Link>
             <div className="flex flex-row gap-3 text-[10px] font-bold text-text-secondary">
+              <Link href="/about" onClick={() => setMobileMenuOpen(false)} className="hover:text-deep-navy">
+                About
+              </Link>
               <Link href="/community" onClick={() => setMobileMenuOpen(false)} className="hover:text-deep-navy">
                 Community
               </Link>

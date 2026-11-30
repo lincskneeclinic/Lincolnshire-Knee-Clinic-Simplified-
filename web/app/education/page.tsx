@@ -7,7 +7,7 @@ import { Button } from "@/components/Button";
 import { PageHeader } from "@/components/PageHeader";
 import { SITE_URL } from "@/lib/site";
 
-const PAGE_TITLE = "Education & Blog Hub | Lincolnshire Knee Clinic";
+const PAGE_TITLE = "Education Hub | Lincolnshire Knee Clinic";
 const PAGE_DESCRIPTION =
   "Access clear, consultant-reviewed patient resources, orthopedic blog articles, and clinical guides designed to help you understand your knee health.";
 const PAGE_URL = `${SITE_URL}/education`;
@@ -107,7 +107,7 @@ export default function EducationHub() {
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/` },
-          { "@type": "ListItem", "position": 2, "name": "Education & Blog", "item": PAGE_URL }
+          { "@type": "ListItem", "position": 2, "name": "Education", "item": PAGE_URL }
         ]
       }
     ]
@@ -116,11 +116,11 @@ export default function EducationHub() {
   return (
     <div className="max-w-7xl mx-auto px-4 md:px-8 py-10 md:py-16 font-sans">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <Breadcrumbs items={[{ label: "Education & Blog" }]} />
+      <Breadcrumbs items={[{ label: "Education" }]} />
 
       <PageHeader
-        category="Education & Blog"
-        title="Education & Blog Hub"
+        category="Education"
+        title="Education Hub"
         subtitle="Access clear, consultant-reviewed patient resources, orthopedic blog articles, and clinical guides designed to help you understand your knee health."
       />
 
