@@ -102,7 +102,8 @@ export async function sendBrevoMail(
   subject: string,
   htmlContent: string,
   toEmail: string | string[],
-  toName?: string
+  toName?: string,
+  replyTo?: { email: string; name?: string }
 ): Promise<SendBrevoMailResult> {
   const apiKey = process.env.BREVO_API_KEY;
   if (!apiKey) {
@@ -128,6 +129,7 @@ export async function sendBrevoMail(
         to: recipients.map((email) => (toName ? { email, name: toName } : { email })),
         subject,
         htmlContent,
+        ...(replyTo ? { replyTo } : {}),
       }),
     });
 

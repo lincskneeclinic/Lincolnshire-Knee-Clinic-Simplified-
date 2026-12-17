@@ -166,7 +166,7 @@ export interface ContactEnquiry {
  * Sends an email alert to clinic admin when a visitor submits the public contact form.
  */
 export async function sendContactEnquiryNotificationEmail(enquiry: ContactEnquiry): Promise<boolean> {
-  const recipientEmail = process.env.CLINIC_ADMIN_EMAIL || "admin@lincsknee.com";
+  const recipientEmail = process.env.CLINIC_ADMIN_EMAIL || "info@lincsknee.com";
   const subject = `[Website Enquiry] New contact form submission from ${enquiry.name}`;
 
   const htmlBody = `
@@ -176,20 +176,20 @@ export async function sendContactEnquiryNotificationEmail(enquiry: ContactEnquir
 
       <div style="background-color: #ffffff; padding: 16px; border-radius: 8px; border-left: 4px solid #0284c7; margin: 20px 0;">
         <p style="margin: 0 0 6px 0; font-size: 12px; color: #64748b; font-weight: bold; text-transform: uppercase;">Name</p>
-        <p style="margin: 0 0 12px 0; font-size: 15px; color: #0f172a;">${enquiry.name}</p>
+        <p style="margin: 0 0 12px 0; font-size: 15px; color: #0f172a;">${escapeHtml(enquiry.name)}</p>
 
         <p style="margin: 0 0 6px 0; font-size: 12px; color: #64748b; font-weight: bold; text-transform: uppercase;">Email</p>
-        <p style="margin: 0 0 12px 0; font-size: 15px; color: #0f172a;">${enquiry.email}</p>
+        <p style="margin: 0 0 12px 0; font-size: 15px; color: #0f172a;">${escapeHtml(enquiry.email)}</p>
 
         ${
           enquiry.phone
             ? `<p style="margin: 0 0 6px 0; font-size: 12px; color: #64748b; font-weight: bold; text-transform: uppercase;">Phone</p>
-               <p style="margin: 0 0 12px 0; font-size: 15px; color: #0f172a;">${enquiry.phone}</p>`
+               <p style="margin: 0 0 12px 0; font-size: 15px; color: #0f172a;">${escapeHtml(enquiry.phone)}</p>`
             : ""
         }
 
         <p style="margin: 0 0 6px 0; font-size: 12px; color: #64748b; font-weight: bold; text-transform: uppercase;">Message</p>
-        <p style="margin: 0; font-size: 15px; color: #0f172a; white-space: pre-wrap;">${enquiry.message}</p>
+        <p style="margin: 0; font-size: 15px; color: #0f172a; white-space: pre-wrap;">${escapeHtml(enquiry.message)}</p>
       </div>
 
       <p style="font-size: 12px; color: #94a3b8; border-top: 1px solid #e2e8f0; padding-top: 12px;">
@@ -198,5 +198,63 @@ export async function sendContactEnquiryNotificationEmail(enquiry: ContactEnquir
     </div>
   `;
 
+  // Prefer Brevo (configured and working) — Microsoft Graph credentials were never filled in,
+  // so enquiries sent only via Graph were silently dropped.
+  if (process.env.BREVO_API_KEY) {
+    const result = await sendBrevoMail(subject, htmlBody, recipientEmail, undefined, { email: enquiry.email, name: enquiry.name });
+    return result.success;
+  }
   return sendGraphMail(subject, htmlBody, recipientEmail);
+}
+
+export function escapeHtml(value: string): string {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+export interface DiagnosticsEnquiry {
+  name: string;
+  email: string;
+  phone: string;
+  scan: string;
+  location: string;
+  scheme: string;
+  details?: string;
+}
+
+/**
+ * Emails a diagnostic scan enquiry to the clinic inbox via Brevo. Returns an honest
+ * success/failure so the website never tells a patient their request was sent when it wasn't.
+ */
+export async function sendDiagnosticsEnquiryEmail(enquiry: DiagnosticsEnquiry): Promise<{ success: boolean; error?: string }> {
+  const recipientEmail = process.env.CLINIC_ADMIN_EMAIL || "info@lincsknee.com";
+  const subject = `[Scan Enquiry] ${enquiry.scan} - ${enquiry.name}`;
+  const row = (label: string, value: string) =>
+    `<p style="margin: 0 0 4px 0; font-size: 12px; color: #64748b; font-weight: bold; text-transform: uppercase;">${label}</p>
+     <p style="margin: 0 0 12px 0; font-size: 15px; color: #0f172a; white-space: pre-wrap;">${escapeHtml(value)}</p>`;
+
+  const htmlBody = `
+    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #1e293b; background-color: #f8fafc; padding: 24px; border: 1px solid #e2e8f0;">
+      <h2 style="color: #0284c7; margin-top: 0;">Lincolnshire Knee Clinic</h2>
+      <h3 style="color: #0f172a; margin-bottom: 8px;">New Diagnostic Scan Enquiry</h3>
+      <div style="background-color: #ffffff; padding: 16px; border-radius: 8px; border-left: 4px solid #0284c7; margin: 20px 0;">
+        ${row("Name", enquiry.name)}
+        ${row("Email", enquiry.email)}
+        ${row("Phone", enquiry.phone)}
+        ${row("Requested scan", enquiry.scan)}
+        ${row("Preferred Vista location", enquiry.location)}
+        ${row("Referral route", enquiry.scheme)}
+        ${row("Symptoms / clinical brief", enquiry.details || "(none given)")}
+      </div>
+      <p style="font-size: 12px; color: #94a3b8; border-top: 1px solid #e2e8f0; padding-top: 12px;">
+        Submitted via the Diagnostics page. Patient gave consent for the clinic to use these details to respond. Reply to this email to contact the patient. Contains health information - do not forward outside the clinic.
+      </p>
+    </div>
+  `;
+
+  return sendBrevoMail(subject, htmlBody, recipientEmail, undefined, { email: enquiry.email, name: enquiry.name });
 }
